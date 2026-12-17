@@ -3,7 +3,6 @@
 Base interfaces for the **Pure** ecosystem — immutable, composable abstractions over .NET primitive types.
 
 [![.NET build & test](https://github.com/kudima03/Pure.Primitives.Abstractions/actions/workflows/build-and-check.yml/badge.svg?branch=main)](https://github.com/kudima03/Pure.Primitives.Abstractions/actions/workflows/build-and-check.yml)
-[![Platforms compatibility check](https://github.com/kudima03/Pure.Primitives.Abstractions/actions/workflows/NativeAOT-compatibility.yml/badge.svg?branch=main)](https://github.com/kudima03/Pure.Primitives.Abstractions/actions/workflows/NativeAOT-compatibility.yml)
 [![Build and Deploy](https://github.com/kudima03/Pure.Primitives.Abstractions/actions/workflows/publish-nuget.yml/badge.svg?branch=main)](https://github.com/kudima03/Pure.Primitives.Abstractions/actions/workflows/publish-nuget.yml)
 [![NuGet](https://img.shields.io/nuget/v/Pure.Primitives.Abstractions)](https://www.nuget.org/packages/Pure.Primitives.Abstractions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE.txt)
